@@ -1,0 +1,704 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "productName": "USB-C Mouse",
+      "currentInventory": 89,
+      "avgSalesPerWeek": 22,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 2,
+      "productName": "Silent Desk Mat",
+      "currentInventory": 249,
+      "avgSalesPerWeek": 80,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 3,
+      "productName": "Silent Screen Protector",
+      "currentInventory": 13,
+      "avgSalesPerWeek": 55,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 4,
+      "productName": "Noise-Cancelling Monitor",
+      "currentInventory": 62,
+      "avgSalesPerWeek": 34,
+      "leadTimeDays": 3
+    },
+    {
+      "id": 5,
+      "productName": "Smart Laptop Stand",
+      "currentInventory": 77,
+      "avgSalesPerWeek": 17,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 6,
+      "productName": "Smart External SSD",
+      "currentInventory": 131,
+      "avgSalesPerWeek": 54,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 7,
+      "productName": "RGB Webcam",
+      "currentInventory": 83,
+      "avgSalesPerWeek": 66,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 8,
+      "productName": "USB-C Mouse",
+      "currentInventory": 59,
+      "avgSalesPerWeek": 68,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 9,
+      "productName": "High-Speed Stylus",
+      "currentInventory": 39,
+      "avgSalesPerWeek": 11,
+      "leadTimeDays": 5
+    },
+    {
+      "id": 10,
+      "productName": "High-Speed Laptop Stand",
+      "currentInventory": 104,
+      "avgSalesPerWeek": 57,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 11,
+      "productName": "Mechanical Laptop Stand",
+      "currentInventory": 12,
+      "avgSalesPerWeek": 15,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 12,
+      "productName": "Heavy-Duty Monitor",
+      "currentInventory": 325,
+      "avgSalesPerWeek": 69,
+      "leadTimeDays": 12
+    },
+    {
+      "id": 13,
+      "productName": "Noise-Cancelling Laptop Stand",
+      "currentInventory": 90,
+      "avgSalesPerWeek": 80,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 14,
+      "productName": "RGB Keyboard",
+      "currentInventory": 80,
+      "avgSalesPerWeek": 41,
+      "leadTimeDays": 4
+    },
+    {
+      "id": 15,
+      "productName": "USB-C Microphone",
+      "currentInventory": 56,
+      "avgSalesPerWeek": 20,
+      "leadTimeDays": 9
+    },
+    {
+      "id": 16,
+      "productName": "Portable Microphone",
+      "currentInventory": 114,
+      "avgSalesPerWeek": 34,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 17,
+      "productName": "Wireless Stylus",
+      "currentInventory": 120,
+      "avgSalesPerWeek": 55,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 18,
+      "productName": "Magnetic Ring Light",
+      "currentInventory": 74,
+      "avgSalesPerWeek": 36,
+      "leadTimeDays": 4
+    },
+    {
+      "id": 19,
+      "productName": "Wireless Docking Station",
+      "currentInventory": 143,
+      "avgSalesPerWeek": 43,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 20,
+      "productName": "USB-C Keyboard",
+      "currentInventory": 71,
+      "avgSalesPerWeek": 78,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 21,
+      "productName": "Ergonomic Cooling Pad",
+      "currentInventory": 95,
+      "avgSalesPerWeek": 29,
+      "leadTimeDays": 12
+    },
+    {
+      "id": 22,
+      "productName": "Portable Charger",
+      "currentInventory": 31,
+      "avgSalesPerWeek": 7,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 23,
+      "productName": "Gaming Microphone",
+      "currentInventory": 131,
+      "avgSalesPerWeek": 67,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 24,
+      "productName": "Bluetooth Power Bank",
+      "currentInventory": 30,
+      "avgSalesPerWeek": 51,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 25,
+      "productName": "USB-C External SSD",
+      "currentInventory": 194,
+      "avgSalesPerWeek": 96,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 26,
+      "productName": "Smart Keyboard",
+      "currentInventory": 140,
+      "avgSalesPerWeek": 57,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 27,
+      "productName": "Ultra-Slim USB Hub",
+      "currentInventory": 260,
+      "avgSalesPerWeek": 79,
+      "leadTimeDays": 9
+    },
+    {
+      "id": 28,
+      "productName": "Silent Stylus",
+      "currentInventory": 8,
+      "avgSalesPerWeek": 37,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 29,
+      "productName": "Compact Webcam",
+      "currentInventory": 116,
+      "avgSalesPerWeek": 49,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 30,
+      "productName": "High-Speed Webcam",
+      "currentInventory": 121,
+      "avgSalesPerWeek": 56,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 31,
+      "productName": "Rechargeable Ring Light",
+      "currentInventory": 203,
+      "avgSalesPerWeek": 64,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 32,
+      "productName": "Magnetic Microphone",
+      "currentInventory": 222,
+      "avgSalesPerWeek": 91,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 33,
+      "productName": "Ultra-Slim Cable Organizer",
+      "currentInventory": 78,
+      "avgSalesPerWeek": 79,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 34,
+      "productName": "RGB Laptop Stand",
+      "currentInventory": 31,
+      "avgSalesPerWeek": 21,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 35,
+      "productName": "Magnetic Stylus",
+      "currentInventory": 2,
+      "avgSalesPerWeek": 19,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 36,
+      "productName": "High-Speed Cable Organizer",
+      "currentInventory": 194,
+      "avgSalesPerWeek": 69,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 37,
+      "productName": "Smart External SSD",
+      "currentInventory": 31,
+      "avgSalesPerWeek": 73,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 38,
+      "productName": "Rechargeable Laptop Stand",
+      "currentInventory": 166,
+      "avgSalesPerWeek": 61,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 39,
+      "productName": "Noise-Cancelling USB Hub",
+      "currentInventory": 43,
+      "avgSalesPerWeek": 78,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 40,
+      "productName": "RGB Webcam",
+      "currentInventory": 137,
+      "avgSalesPerWeek": 97,
+      "leadTimeDays": 12
+    },
+    {
+      "id": 41,
+      "productName": "4K Mouse",
+      "currentInventory": 42,
+      "avgSalesPerWeek": 87,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 42,
+      "productName": "4K Ring Light",
+      "currentInventory": 150,
+      "avgSalesPerWeek": 41,
+      "leadTimeDays": 12
+    },
+    {
+      "id": 43,
+      "productName": "RGB Microphone",
+      "currentInventory": 424,
+      "avgSalesPerWeek": 87,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 44,
+      "productName": "Bluetooth Ring Light",
+      "currentInventory": 229,
+      "avgSalesPerWeek": 100,
+      "leadTimeDays": 9
+    },
+    {
+      "id": 45,
+      "productName": "Wireless Webcam",
+      "currentInventory": 11,
+      "avgSalesPerWeek": 6,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 46,
+      "productName": "Portable Keyboard",
+      "currentInventory": 83,
+      "avgSalesPerWeek": 25,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 47,
+      "productName": "Ultra-Slim Charger",
+      "currentInventory": 79,
+      "avgSalesPerWeek": 14,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 48,
+      "productName": "Wireless Ring Light",
+      "currentInventory": 217,
+      "avgSalesPerWeek": 72,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 49,
+      "productName": "Noise-Cancelling Charger",
+      "currentInventory": 130,
+      "avgSalesPerWeek": 96,
+      "leadTimeDays": 3
+    },
+    {
+      "id": 50,
+      "productName": "Rechargeable Microphone",
+      "currentInventory": 202,
+      "avgSalesPerWeek": 53,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 51,
+      "productName": "Gaming USB Hub",
+      "currentInventory": 256,
+      "avgSalesPerWeek": 69,
+      "leadTimeDays": 10
+    },
+    {
+      "id": 52,
+      "productName": "Silent USB Hub",
+      "currentInventory": 0,
+      "avgSalesPerWeek": 16,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 53,
+      "productName": "RGB Desk Mat",
+      "currentInventory": 96,
+      "avgSalesPerWeek": 66,
+      "leadTimeDays": 4
+    },
+    {
+      "id": 54,
+      "productName": "Vertical Docking Station",
+      "currentInventory": 50,
+      "avgSalesPerWeek": 74,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 55,
+      "productName": "Portable Stylus",
+      "currentInventory": 66,
+      "avgSalesPerWeek": 58,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 56,
+      "productName": "Waterproof USB Hub",
+      "currentInventory": 50,
+      "avgSalesPerWeek": 99,
+      "leadTimeDays": 10
+    },
+    {
+      "id": 57,
+      "productName": "Vertical Mouse",
+      "currentInventory": 5,
+      "avgSalesPerWeek": 73,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 58,
+      "productName": "High-Speed Desk Mat",
+      "currentInventory": 459,
+      "avgSalesPerWeek": 83,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 59,
+      "productName": "Smart Mouse",
+      "currentInventory": 16,
+      "avgSalesPerWeek": 26,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 60,
+      "productName": "Magnetic Keyboard",
+      "currentInventory": 17,
+      "avgSalesPerWeek": 21,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 61,
+      "productName": "4K Docking Station",
+      "currentInventory": 119,
+      "avgSalesPerWeek": 33,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 62,
+      "productName": "Gaming Ring Light",
+      "currentInventory": 0,
+      "avgSalesPerWeek": 34,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 63,
+      "productName": "Vertical Headset",
+      "currentInventory": 25,
+      "avgSalesPerWeek": 15,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 64,
+      "productName": "Magnetic Webcam",
+      "currentInventory": 54,
+      "avgSalesPerWeek": 46,
+      "leadTimeDays": 4
+    },
+    {
+      "id": 65,
+      "productName": "Smart Screen Protector",
+      "currentInventory": 139,
+      "avgSalesPerWeek": 62,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 66,
+      "productName": "Waterproof Microphone",
+      "currentInventory": 68,
+      "avgSalesPerWeek": 49,
+      "leadTimeDays": 5
+    },
+    {
+      "id": 67,
+      "productName": "Heavy-Duty Speaker",
+      "currentInventory": 1,
+      "avgSalesPerWeek": 96,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 68,
+      "productName": "Compact Ring Light",
+      "currentInventory": 36,
+      "avgSalesPerWeek": 10,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 69,
+      "productName": "Rechargeable Power Bank",
+      "currentInventory": 105,
+      "avgSalesPerWeek": 71,
+      "leadTimeDays": 9
+    },
+    {
+      "id": 70,
+      "productName": "Waterproof Mouse",
+      "currentInventory": 56,
+      "avgSalesPerWeek": 43,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 71,
+      "productName": "Smart External SSD",
+      "currentInventory": 203,
+      "avgSalesPerWeek": 40,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 72,
+      "productName": "Bluetooth Desk Mat",
+      "currentInventory": 18,
+      "avgSalesPerWeek": 20,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 73,
+      "productName": "Heavy-Duty Cable Organizer",
+      "currentInventory": 26,
+      "avgSalesPerWeek": 45,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 74,
+      "productName": "Compact Screen Protector",
+      "currentInventory": 316,
+      "avgSalesPerWeek": 63,
+      "leadTimeDays": 12
+    },
+    {
+      "id": 75,
+      "productName": "Waterproof Webcam",
+      "currentInventory": 21,
+      "avgSalesPerWeek": 28,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 76,
+      "productName": "Magnetic Charger",
+      "currentInventory": 118,
+      "avgSalesPerWeek": 93,
+      "leadTimeDays": 3
+    },
+    {
+      "id": 77,
+      "productName": "4K Ring Light",
+      "currentInventory": 14,
+      "avgSalesPerWeek": 60,
+      "leadTimeDays": 4
+    },
+    {
+      "id": 78,
+      "productName": "Wireless Webcam",
+      "currentInventory": 23,
+      "avgSalesPerWeek": 39,
+      "leadTimeDays": 7
+    },
+    {
+      "id": 79,
+      "productName": "Heavy-Duty Router",
+      "currentInventory": 173,
+      "avgSalesPerWeek": 46,
+      "leadTimeDays": 12
+    },
+    {
+      "id": 80,
+      "productName": "Vertical External SSD",
+      "currentInventory": 124,
+      "avgSalesPerWeek": 33,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 81,
+      "productName": "Compact Monitor",
+      "currentInventory": 331,
+      "avgSalesPerWeek": 98,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 82,
+      "productName": "Silent Keyboard",
+      "currentInventory": 93,
+      "avgSalesPerWeek": 73,
+      "leadTimeDays": 8
+    },
+    {
+      "id": 83,
+      "productName": "Heavy-Duty Mouse",
+      "currentInventory": 472,
+      "avgSalesPerWeek": 100,
+      "leadTimeDays": 11
+    },
+    {
+      "id": 84,
+      "productName": "Gaming Webcam",
+      "currentInventory": 95,
+      "avgSalesPerWeek": 49,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 85,
+      "productName": "Waterproof USB Hub",
+      "currentInventory": 54,
+      "avgSalesPerWeek": 88,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 86,
+      "productName": "RGB Laptop Stand",
+      "currentInventory": 139,
+      "avgSalesPerWeek": 97,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 87,
+      "productName": "Bluetooth Microphone",
+      "currentInventory": 31,
+      "avgSalesPerWeek": 67,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 88,
+      "productName": "RGB Headset",
+      "currentInventory": 47,
+      "avgSalesPerWeek": 19,
+      "leadTimeDays": 10
+    },
+    {
+      "id": 89,
+      "productName": "USB-C Cable Organizer",
+      "currentInventory": 148,
+      "avgSalesPerWeek": 58,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 90,
+      "productName": "4K Keyboard",
+      "currentInventory": 30,
+      "avgSalesPerWeek": 53,
+      "leadTimeDays": 1
+    },
+    {
+      "id": 91,
+      "productName": "RGB Stylus",
+      "currentInventory": 80,
+      "avgSalesPerWeek": 99,
+      "leadTimeDays": 3
+    },
+    {
+      "id": 92,
+      "productName": "Compact Keyboard",
+      "currentInventory": 33,
+      "avgSalesPerWeek": 70,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 93,
+      "productName": "Heavy-Duty Monitor",
+      "currentInventory": 143,
+      "avgSalesPerWeek": 100,
+      "leadTimeDays": 4
+    },
+    {
+      "id": 94,
+      "productName": "Vertical Cable Organizer",
+      "currentInventory": 164,
+      "avgSalesPerWeek": 100,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 95,
+      "productName": "Ultra-Slim Laptop Stand",
+      "currentInventory": 73,
+      "avgSalesPerWeek": 31,
+      "leadTimeDays": 13
+    },
+    {
+      "id": 96,
+      "productName": "Waterproof Headset",
+      "currentInventory": 435,
+      "avgSalesPerWeek": 83,
+      "leadTimeDays": 14
+    },
+    {
+      "id": 97,
+      "productName": "Magnetic External SSD",
+      "currentInventory": 0,
+      "avgSalesPerWeek": 32,
+      "leadTimeDays": 2
+    },
+    {
+      "id": 98,
+      "productName": "High-Speed Webcam",
+      "currentInventory": 213,
+      "avgSalesPerWeek": 97,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 99,
+      "productName": "Compact Laptop Stand",
+      "currentInventory": 118,
+      "avgSalesPerWeek": 49,
+      "leadTimeDays": 6
+    },
+    {
+      "id": 100,
+      "productName": "Bluetooth Stylus",
+      "currentInventory": 5,
+      "avgSalesPerWeek": 23,
+      "leadTimeDays": 4
+    }
+  ]
+}
